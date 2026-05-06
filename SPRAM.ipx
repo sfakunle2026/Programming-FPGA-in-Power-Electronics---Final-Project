@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DiamondModule name="SPRAM" module="Distributed_SPRAM" VendorName="Lattice Semiconductor Corporation" generator="IPexpress" date="2026 04 21 20:43:13.371" version="3.9" type="Module" synthesis="lse" source_format="VHDL">
+  <Package>
+		<File name="" type="" modified="2026 04 21 20:43:13.370"/>
+		<File name="SPRAM.lpc" type="lpc" modified="2026 04 21 20:43:10.864"/>
+		<File name="SPRAM.vhd" type="top_level_vhdl" modified="2026 04 21 20:43:11.035"/>
+		<File name="SPRAM_tmpl.vhd" type="template_vhdl" modified="2026 04 21 20:43:11.036"/>
+		<File name="tb_SPRAM_tmpl.vhd" type="testbench_vhdl" modified="2026 04 21 20:43:11.041"/>
+  </Package>
+</DiamondModule>

@@ -1,0 +1,246 @@
+# Reading pref.tcl
+# //  Questa Lattice OEM Edition-64
+# //  Version 2024.2 win64 May 20 2024
+# //
+# // Unpublished work. Copyright 2024 Siemens
+# //
+# // This material contains trade secrets or otherwise confidential information
+# // owned by Siemens Industry Software Inc. or its affiliates (collectively,
+# // "SISW"), or its licensors. Access to and use of this information is strictly
+# // limited as set forth in the Customer's applicable agreements with SISW.
+# //
+# // This material may not be copied, distributed, or otherwise disclosed outside
+# // of the Customer's facilities without the express written permission of SISW,
+# // and may not be used in any way not expressly authorized by SISW.
+# //
+# do {C:/Users/FAKUNLE Samuel/Documents/FPGA_Projects/Bus_Interface_UART_PWM_SPI/sim1/sim1.mdo}
+# Loading project sim1
+# Questa Lattice OEM Edition-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 22:01:18 on Apr 22,2026
+# vcom -reportprogress 300 -work work C:/Users/FAKUNLE Samuel/Documents/FPGA_Projects/Bus_Interface_UART_PWM_SPI/Bus_Interface_Common.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package std_logic_arith
+# -- Loading package STD_LOGIC_UNSIGNED
+# -- Loading package NUMERIC_STD
+# -- Compiling package Bus_Interface_Common
+# -- Compiling package body Bus_Interface_Common
+# -- Loading package Bus_Interface_Common
+# End time: 22:01:18 on Apr 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Questa Lattice OEM Edition-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 22:01:18 on Apr 22,2026
+# vcom -reportprogress 300 -work work C:/Users/FAKUNLE Samuel/Documents/FPGA_Projects/Bus_Interface_UART_PWM_SPI/Generic_Components.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package std_logic_arith
+# -- Loading package STD_LOGIC_UNSIGNED
+# -- Loading package NUMERIC_STD
+# -- Loading package Bus_Interface_Common
+# -- Compiling entity Bus_Int
+# -- Compiling architecture behavior of Bus_Int
+# -- Compiling entity STD_FIFO
+# -- Compiling architecture Behavioral of STD_FIFO
+# -- Compiling entity PWM_16b
+# -- Compiling architecture Behavioral of PWM_16b
+# -- Compiling entity Sreg_PS_16
+# -- Compiling architecture BEHAVIOR of Sreg_PS_16
+# -- Compiling entity Sreg_SP_16
+# -- Compiling architecture BEHAVIOR of Sreg_SP_16
+# -- Compiling entity Std_Counter
+# -- Compiling architecture BEHAVIOR of Std_Counter
+# End time: 22:01:19 on Apr 22,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Questa Lattice OEM Edition-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 22:01:19 on Apr 22,2026
+# vcom -reportprogress 300 -work work C:/Users/FAKUNLE Samuel/Documents/FPGA_Projects/Bus_Interface_UART_PWM_SPI/SPI_ADC.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package std_logic_arith
+# -- Loading package STD_LOGIC_UNSIGNED
+# -- Loading package NUMERIC_STD
+# -- Compiling entity SPI_ROM
+# -- Compiling architecture behavior of SPI_ROM
+# -- Loading package Bus_Interface_Common
+# -- Compiling entity ADC_Int
+# -- Compiling architecture Behavioral of ADC_Int
+# End time: 22:01:19 on Apr 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Questa Lattice OEM Edition-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 22:01:19 on Apr 22,2026
+# vcom -reportprogress 300 -work work C:/Users/FAKUNLE Samuel/Documents/FPGA_Projects/Bus_Interface_UART_PWM_SPI/LED_Ctrl.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package std_logic_arith
+# -- Loading package STD_LOGIC_UNSIGNED
+# -- Loading package NUMERIC_STD
+# -- Loading package Bus_Interface_Common
+# -- Compiling entity LED_Ctrl
+# -- Compiling architecture Behavioral of LED_Ctrl
+# End time: 22:01:19 on Apr 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Questa Lattice OEM Edition-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 22:01:19 on Apr 22,2026
+# vcom -reportprogress 300 -work work C:/Users/FAKUNLE Samuel/Documents/FPGA_Projects/Bus_Interface_UART_PWM_SPI/UART_Usr_Int.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package std_logic_arith
+# -- Loading package STD_LOGIC_UNSIGNED
+# -- Loading package NUMERIC_STD
+# -- Loading package Bus_Interface_Common
+# -- Compiling entity RS232_Usr_Int
+# -- Compiling architecture Behavioral of RS232_Usr_Int
+# ** Warning: C:/Users/FAKUNLE Samuel/Documents/FPGA_Projects/Bus_Interface_UART_PWM_SPI/UART_Usr_Int.vhd(427): (vcom-1445) Duplicate signal "temp_data_reg_o" found in sensitivity list.
+# End time: 22:01:19 on Apr 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 1
+# Questa Lattice OEM Edition-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 22:01:19 on Apr 22,2026
+# vcom -reportprogress 300 -work work C:/Users/FAKUNLE Samuel/Documents/FPGA_Projects/Bus_Interface_UART_PWM_SPI/SPRAM.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package std_logic_arith
+# -- Loading package components
+# -- Compiling entity SPRAM
+# -- Compiling architecture Structure of SPRAM
+# -- Compiling configuration Structure_CON
+# -- Loading entity SPRAM
+# -- Loading architecture Structure of SPRAM
+# -- Loading package VITAL_Timing
+# -- Loading entity inv
+# -- Loading package STD_LOGIC_UNSIGNED
+# -- Loading package VITAL_Primitives
+# -- Loading package mem2
+# -- Loading entity rom16x1a
+# -- Loading entity vhi
+# -- Loading package global
+# -- Loading entity fd1p3dx
+# -- Loading entity mux321
+# -- Loading entity mux21
+# -- Loading package mem1
+# -- Loading entity spr16x4c
+# End time: 22:01:20 on Apr 22,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# Questa Lattice OEM Edition-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 22:01:20 on Apr 22,2026
+# vcom -reportprogress 300 -work work C:/Users/FAKUNLE Samuel/Documents/FPGA_Projects/Bus_Interface_UART_PWM_SPI/Bus_Master.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package std_logic_arith
+# -- Loading package STD_LOGIC_UNSIGNED
+# -- Loading package NUMERIC_STD
+# -- Loading package Bus_Interface_Common
+# -- Compiling entity Bus_Master
+# -- Compiling architecture Behavioral of Bus_Master
+# End time: 22:01:20 on Apr 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Questa Lattice OEM Edition-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 22:01:20 on Apr 22,2026
+# vcom -reportprogress 300 -work work C:/Users/FAKUNLE Samuel/Documents/FPGA_Projects/Bus_Interface_UART_PWM_SPI/PLL_Clk.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package std_logic_arith
+# -- Loading package components
+# -- Compiling entity PLL_Clk
+# -- Compiling architecture Structure of PLL_Clk
+# ** Warning: C:/Users/FAKUNLE Samuel/Documents/FPGA_Projects/Bus_Interface_UART_PWM_SPI/PLL_Clk.vhd(147): (vcom-1615) Existing configuration 'Structure_CON' at C:/Users/FAKUNLE Samuel/Documents/FPGA_Projects/Bus_Interface_UART_PWM_SPI/SPRAM.vhd(5721) will be overwritten.
+# -- Compiling configuration Structure_CON
+# -- Loading entity PLL_Clk
+# -- Loading architecture Structure of PLL_Clk
+# -- Loading package VITAL_Timing
+# -- Loading entity vlo
+# -- Loading package STD_LOGIC_UNSIGNED
+# -- Loading package VITAL_Primitives
+# -- Loading entity ehxpllj
+# End time: 22:01:20 on Apr 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 1
+# Questa Lattice OEM Edition-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 22:01:20 on Apr 22,2026
+# vcom -reportprogress 300 -work work C:/Users/FAKUNLE Samuel/Documents/FPGA_Projects/Bus_Interface_UART_PWM_SPI/Bus_Interface_Top.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package std_logic_arith
+# -- Loading package STD_LOGIC_UNSIGNED
+# -- Loading package NUMERIC_STD
+# -- Loading package Bus_Interface_Common
+# -- Compiling entity Bus_Interface_Top
+# -- Compiling architecture Behavioral of Bus_Interface_Top
+# End time: 22:01:20 on Apr 22,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# Questa Lattice OEM Edition-64 vcom 2024.2 Compiler 2024.05 May 20 2024
+# Start time: 22:01:20 on Apr 22,2026
+# vcom -reportprogress 300 -work work C:/Users/FAKUNLE Samuel/Documents/FPGA_Projects/Bus_Interface_UART_PWM_SPI/Bus_Interface_tb.vhd 
+# -- Loading package STANDARD
+# -- Loading package TEXTIO
+# -- Loading package std_logic_1164
+# -- Loading package std_logic_arith
+# -- Loading package STD_LOGIC_UNSIGNED
+# -- Loading package NUMERIC_STD
+# -- Compiling entity Bus_Interface_TestBench
+# -- Compiling architecture behavior of Bus_Interface_TestBench
+# End time: 22:01:21 on Apr 22,2026, Elapsed time: 0:00:01
+# Errors: 0, Warnings: 0
+# vsim -voptargs="+acc" -L work -L pmi_work -L ovi_machxo3d Bus_Interface_TestBench -t ps 
+# Start time: 22:01:23 on Apr 22,2026
+# ** Note: (vsim-3812) Design is being optimized...
+# ** Warning: (vopt-10587) Some optimizations are turned off because the +acc switch is in effect. This will cause your simulation to run slowly. Please use -access/-debug to maintain needed visibility. The +acc switch would be deprecated in a future release.
+# ** Note: (vopt-143) Recognized 2 FSMs in architecture body "ADC_Int(Behavioral)".
+# ** Note: (vopt-143) Recognized 1 FSM in architecture body "Bus_Master(Behavioral)".
+# ** Note: (vopt-143) Recognized 3 FSMs in architecture body "RS232_Usr_Int(Behavioral)".
+# ** Note: (vopt-143) Recognized 5 FSMs in architecture body "LED_Ctrl(Behavioral)".
+# ** Note: (vopt-143) Recognized 1 FSM in architecture body "Bus_Int(behavior)".
+# ** Note: (vsim-12126) Error and warning message counts have been restored: Errors=0, Warnings=1.
+# Loading std.standard
+# Loading std.textio(body)
+# Loading ieee.std_logic_1164(body)
+# Loading ieee.std_logic_arith(body)
+# Loading ieee.std_logic_unsigned(body)
+# Loading ieee.numeric_std(body)
+# Loading work.bus_interface_testbench(behavior)#1
+# Loading work.bus_interface_common(body)
+# Loading work.bus_interface_top(behavioral)#1
+# Loading machxo3d.OSCJ(fast)
+# Loading machxo3d.components(body)
+# Loading work.pll_clk(structure)#1
+# Loading ieee.vital_timing(body)
+# Loading ieee.vital_primitives(body)
+# Loading machxo3d.vlo(v)#1
+# Loading machxo3d.ehxpllj(v)#1
+# Loading work.bus_master(behavioral)#1
+# Loading work.spram(structure)#1
+# Loading machxo3d.inv(v)#1
+# Loading machxo3d.mem2(body)
+# Loading machxo3d.rom16x1a(v)#1
+# Loading machxo3d.rom16x1a(v)#2
+# Loading machxo3d.vhi(v)#1
+# Loading machxo3d.global(body)
+# Loading machxo3d.fd1p3dx(v)#1
+# Loading machxo3d.mux321(v)#1
+# Loading machxo3d.mux21(v)#1
+# Loading machxo3d.mem1(body)
+# Loading machxo3d.spr16x4c(v)#1
+# Loading work.rs232_usr_int(behavioral)#1
+# Loading work.std_fifo(behavioral)#1
+# Loading work.bus_int(behavior)#1
+# Loading work.std_counter(behavior)#1
+# Loading work.led_ctrl(behavioral)#1
+# Loading work.std_counter(behavior)#2
+# Loading work.adc_int(behavioral)#1
+# Loading work.spi_rom(behavior)#1
+# Loading work.sreg_ps_16(behavior)#1
+# Loading work.sreg_sp_16(behavior)#1
+# .main_pane.wave.interior.cs.body.pw.wf
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 0 ps  Iteration: 0  Instance: /bus_interface_testbench/uut/BM
+# ** Warning: There is an 'U'|'X'|'W'|'Z'|'-' in an arithmetic operand, the result will be 'X'(es).
+#    Time: 60170 ps  Iteration: 2  Instance: /bus_interface_testbench/uut
+run
+# Causality operation skipped due to absence of debug database file
